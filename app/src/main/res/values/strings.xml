@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">MENSAJES KDF LuX</string>
+    <string name="title_conversations">Conversaciones</string>
+    <string name="title_vault">Bóveda KDF LuX</string>
+    <string name="title_settings">Ajustes KDF</string>
+    <string name="title_security">Seguridad y Protocolos</string>
+    <string name="subtitle_security">E2EE Signal • Spam IA • SQLCipher</string>
+    <string name="search_hint">Buscar chats, contactos o números…</string>
+    <string name="new_chat">Nuevo Mensaje</string>
+    <string name="action_pin">Fijar</string>
+    <string name="action_unpin">Desfijar</string>
+    <string name="action_archive">Archivar</string>
+    <string name="action_mute">Silenciar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_secure_vault">Mover a Bóveda</string>
+    <string name="action_mark_read">Marcar como leído</string>
+    <string name="action_scan_spam">Analizar con IA</string>
+    <string name="status_e2ee">E2EE Activo</string>
+    <string name="status_spam_detected">Posible Spam Detectado</string>
+    <string name="status_secure">Verificado y Cifrado</string>
+</resources>

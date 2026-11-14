@@ -1,0 +1,8 @@
+{
+  "name": "Remix MENSAJES KDF LuX",
+  "description": "Secure multiprotocol messaging app for SMS, MMS, and RCS with high-performance UI and end-to-end encryption.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
